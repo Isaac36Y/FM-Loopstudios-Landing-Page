@@ -4,44 +4,110 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  <link rel="stylesheet" href="style.scss" >
+  <link rel="stylesheet" href="dist/style.css" >
   <title>Frontend Mentor | Loopstudios landing page</title>
 </head>
 <body>
-  About
-  Careers
-  Events
-  Products
-  Support
+  <header class="header">
+    <nav class="header__nav header__nav-mobile" aria-label="Main Navigation">
+      <img src="./images/logo.svg" alt="">
+      <button type="button" class="header__button" aria-controls="nav-list"><img src="./images/icon-hamburger.svg" alt=""></button>
+      <ol class="header__list" id="nav-list">
+        <li class="header__item">About</li>
+        <li class="header__item">Careers</li>
+        <li class="header__item">Events</li>
+        <li class="header__item">Products</li>
+        <li class="header__item">Support</li>
+      </ol>
+    </nav>
+      <!-- one nav for mobile the other is for desktop -->
+    <nav class="header__nav header__nav-desktop" aria-label="Main Navigation" hidden>
+      <ol class="header__list">
+        <li class="header__item">About</li>
+        <li class="header__item">Careers</li>
+        <li class="header__item">Events</li>
+        <li class="header__item">Products</li>
+        <li class="header__item">Support</li>
+      </ol>
+    </nav>
+    <h1 class="header__title">Immersive experiences that deliver</h1>
+  </header>
 
-  Immersive experiences that deliver
+  <main class="main">
+    <section class="info">
+      <h2 class="info__title">The leader in interactive VR</h2>
+      <p class="info__par">
+        Founded in 2011, Loopstudios has been producing world-class virtual reality
+        projects for some of the best companies around the globe. Our award-winning
+        creations have transformed businesses through digital experiences that bind
+        to their brand.
+      </p>
+    </section>
+    <section class="creations">
+      <div class="creations__header-container">
+        <h2 class="creations__title">Our creations</h2>
+        <button type="button" class="creations__button creations__button--desktop">See all</button>
+      </div>
+      <button type="button" class="creations__card">
+        <img class="creations__card-img creations__card-img--mobile" src="./images/mobile/image-deep-earth.jpg" alt="A picture of planet earth">
+        <img class="creations__card-img creations__card-img--desktop" src="./images/desktop/image-deep-earth.jpg" alt="A picture of planet earth">
+        <h3 class="creations__card-title">DEEP EARTH</h3>
+      </button>
+      <button type="button" class="creations__card">
+        <img class="creations__card-img creations__card-img--mobile" src="./images/mobile/image-night-arcade.jpg" alt="A lit up ski ball machine">
+        <img class="creations__card-img creations__card-img--desktop" src="./images/desktop/image-night-arcade.jpg" alt="A lit up ski ball machine">
+        <h3 class="creations__card-title">NIGHT ARCADE</h3>
+      </button>
+      <button type="button" class="creations__card">
+        <img class="creations__card-img creations__card-img--mobile" src="./images/mobile/image-soccer-team.jpg" alt="A boy playing soccer">
+        <img class="creations__card-img creations__card-img--desktop" src="./images/desktop/image-soccer-team.jpg" alt="A boy playing soccer">
+        <h3 class="creations__card-title">SOCCER TEAM VR</h3>
+      </button>
+      <button type="button" class="creations__card">
+        <img class="creations__card-img creations__card-img--mobile" src="./images/mobile/image-grid.jpg" alt="The side profile of a sports card">
+        <img class="creations__card-img creations__card-img--desktop" src="./images/desktop/image-grid.jpg" alt="The side profile of a sports card">
+        <h3 class="creations__card-title">THE GRID</h3>
+      </button>
+      <button type="button" class="creations__card">
+        <img class="creations__card-img creations__card-img--mobile" src="./images/mobile/image-from-above.jpg" alt="An arial view of a curvy road">
+        <img class="creations__card-img creations__card-img--desktop" src="./images/desktop/image-from-above.jpg" alt="An arial view of a curvy road">
+        <h3 class="creations__card-title">FROM UP ABOVE VR</h3>
+      </button>
+      <button type="button" class="creations__card">
+        <img class="creations__card-img creations__card-img--mobile" src="./images/mobile/image-pocket-borealis.jpg" alt="A picture of the northern lights">
+        <img class="creations__card-img creations__card-img--desktop" src="./images/desktop/image-pocket-borealis.jpg" alt="A picture of the northern lights">
+        <h3 class="creations__card-title">POCKET BOREALIS</h3>
+      </button>
+      <button type="button" class="creations__card">
+        <img class="creations__card-img creations__card-img--mobile" src="./images/mobile/image-curiosity.jpg" alt="The Mars Rover on Mars">
+        <img class="creations__card-img creations__card-img--desktop" src="./images/desktop/image-curiosity.jpg" alt="The Mars Rover on Mars">
+        <h3 class="creations__card-title">THE CURIOSITY</h3>
+      </button>
+      <button type="button" class="creations__card">
+        <img class="creations__card-img creations__card-img--mobile" src="./images/mobile/image-fisheye.jpg" alt="A crazy fisheyed picture">
+        <img class="creations__card-img creations__card-img--desktop" src="./images/desktop/image-fisheye.jpg" alt="A crazy fisheyed picture">
+        <h3 class="creations__card-title">MAKE IT FISHEYE</h3>
+      </button>
+      <button type="button" class="creations__button creations__button--mobile">See all</button>
+    </section>
+  </main>
 
-  The leader in interactive VR
-
-  Founded in 2011, Loopstudios has been producing world-class virtual reality 
-  projects for some of the best companies around the globe. Our award-winning 
-  creations have transformed businesses through digital experiences that bind 
-  to their brand.
-
-  Our creations
-
-  See all
-
-  Deep earth
-  Night arcade
-  Soccer team VR
-  The grid
-  From up above VR
-  Pocket borealis
-  The curiosity
-  Make it fisheye
-
-  About
-  Careers
-  Events
-  Products
-  Support
-
-  © 2021 Loopstudios. All rights reserved.
+  <footer class="footer">
+    <img class="footer__logo" src="./images/logo.svg" alt="" srcset="">
+    <ol class="footer__list">
+      <li class="footer__item">About</li>
+      <li class="footer__item">Careers</li>
+      <li class="footer__item">Events</li>
+      <li class="footer__item">Products</li>
+      <li class="footer__item">Support</li>
+    </ol>
+    <div class="footer__social-link-container">
+      <img src="./images/icon-facebook.svg" alt="" class="footer__social-link">
+      <img src="./images/icon-twitter.svg" alt="" class="footer__social-link">
+      <img src="./images/icon-pinterest.svg" alt="" class="footer__social-link">
+      <img src="./images/icon-instagram.svg" alt="" class="footer__social-link">
+    </div>
+    <p class="footer__copyright">© 2021 Loopstudios. All rights reserved.</p>
+  </footer>
 </body>
 </html>
